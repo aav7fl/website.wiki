@@ -19,6 +19,6 @@ This site uses:
 
 ---
 
-`source` [default] branch contains the website source code.
+`master` [default] branch contains the website source code.
 
-`master` branch contains the generated website.
+`gh-pages` branch contains the generated website.
