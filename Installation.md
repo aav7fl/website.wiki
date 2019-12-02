@@ -6,7 +6,7 @@ From the root directory of the repository:
 
   `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
 
-  `rvm install 2.2 --default`
+  `rvm install 2.6 --default`
 
 1. Install Bundler & Install Ruby Gem Dependency Files
 
