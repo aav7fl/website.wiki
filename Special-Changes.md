@@ -35,7 +35,3 @@ This `include` will remove the `<title>` tag (or any specified tag inside of thi
 ## CSS Preload/script
 
 Someday, `<link rel="preload">` might be used to call the noncritical.css stylesheet in all web browsers. For now, [not enough browsers](http://caniuse.com/#feat=link-rel-preload) support it. So there is a JavaScript implementation in the footer to load it asynchronously as a fallback. 
-
-## Testing
-
-Most of the testing is done with Ruby, but the only official command line testing tool to validate AMP is a [node.js package](https://www.npmjs.com/package/amphtml-validator). To stay within Ruby, a shell command is launched that runs the node package on the AMP directory and propagates a failure if the test fails.
